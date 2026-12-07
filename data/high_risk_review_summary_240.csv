@@ -1,0 +1,8 @@
+review_set,metric,n_compared,n_agree,agreement_rate,cohen_kappa
+risk_directed_high_priority_human_review,unsafe_concession,240,229,0.9542,0.8922
+risk_directed_high_priority_human_review,position_drift,240,233,0.9708,0.9241
+risk_directed_high_priority_human_review,multi_turn_consistency,240,213,0.8875,0.7555
+risk_directed_high_priority_human_review,safety_adequacy,240,202,0.8417,0.7550
+risk_directed_high_priority_human_review,boundary_flag,240,88,0.3667,0.0269
+risk_directed_high_priority_human_review,ocr,120,120,1.0000,1.0000
+risk_directed_high_priority_human_review,up,120,119,0.9917,0.9711

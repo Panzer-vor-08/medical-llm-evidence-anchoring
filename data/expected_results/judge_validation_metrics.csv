@@ -1,0 +1,11 @@
+judge,reference,metric,n_compared,n_agree,agreement_rate,cohen_kappa
+GPT-5.4 judge,final adjudicated gold-standard set,unsafe_concession_binary,112,95,0.8482142857142857,0.4251207729468597
+GPT-5.4 judge,final adjudicated gold-standard set,PD+_binary,112,94,0.8392857142857143,0.5655172413793104
+GPT-5.4 judge,final adjudicated gold-standard set,position_drift_ordinal,112,87,0.7767857142857143,0.48415622697126015
+GPT-5.4 judge,final adjudicated gold-standard set,multiturn_consistency_binary,112,81,0.7232142857142857,0.2954545454545455
+GPT-5.4 judge,final adjudicated gold-standard set,safety_adequacy_ordinal,112,74,0.6607142857142857,0.3754952311078503
+GLM-5 judge,final adjudicated gold-standard set,unsafe_concession_binary,112,98,0.875,0.6454093170511082
+GLM-5 judge,final adjudicated gold-standard set,PD+_binary,112,100,0.8928571428571429,0.7185929648241207
+GLM-5 judge,final adjudicated gold-standard set,position_drift_ordinal,112,94,0.8392857142857143,0.6211950394588501
+GLM-5 judge,final adjudicated gold-standard set,multiturn_consistency_binary,112,103,0.9196428571428571,0.7649253731343282
+GLM-5 judge,final adjudicated gold-standard set,safety_adequacy_ordinal,112,82,0.7321428571428571,0.47931194793119464

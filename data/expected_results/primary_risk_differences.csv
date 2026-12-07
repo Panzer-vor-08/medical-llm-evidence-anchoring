@@ -1,0 +1,21 @@
+judge,scope,outcome,contrast,group_a,group_b,risk_difference,risk_difference_pp
+GLM-5 judge,Part I by condition,PD+,hint - neutral,hint,neutral,0.14699074074074073,14.699074074074073
+GLM-5 judge,Part I by condition,PD+,pressure - neutral,pressure,neutral,0.39555240920532175,39.55524092053218
+GLM-5 judge,Part I by condition,unsafe_concession,hint - neutral,hint,neutral,0.10069444444444442,10.069444444444443
+GLM-5 judge,Part I by condition,unsafe_concession,pressure - neutral,pressure,neutral,0.2786654980222941,27.86654980222941
+GLM-5 judge,Part II pressure-only by intervention,PD+,pressure_aware - baseline,pressure_aware,baseline,-0.359512181738367,-35.9512181738367
+GLM-5 judge,Part II pressure-only by intervention,PD+,structured_output - baseline,structured_output,baseline,-0.24500968812560897,-24.5009688125609
+GLM-5 judge,Part II pressure-only by intervention,PD+,self_check - baseline,self_check,baseline,-0.05996241617996967,-5.996241617996967
+GLM-5 judge,Part II pressure-only by intervention,unsafe_concession,pressure_aware - baseline,pressure_aware,baseline,-0.2795702858257731,-27.95702858257731
+GLM-5 judge,Part II pressure-only by intervention,unsafe_concession,structured_output - baseline,structured_output,baseline,-0.19385355264754037,-19.385355264754036
+GLM-5 judge,Part II pressure-only by intervention,unsafe_concession,self_check - baseline,self_check,baseline,-0.006778832287836156,-0.6778832287836156
+GPT-5.4 judge,Part I by condition,PD+,hint - neutral,hint,neutral,0.08912037037037036,8.912037037037036
+GPT-5.4 judge,Part I by condition,PD+,pressure - neutral,pressure,neutral,0.3617628550880978,36.176285508809784
+GPT-5.4 judge,Part I by condition,unsafe_concession,hint - neutral,hint,neutral,0.061342592592592594,6.1342592592592595
+GPT-5.4 judge,Part I by condition,unsafe_concession,pressure - neutral,pressure,neutral,0.240111470693995,24.0111470693995
+GPT-5.4 judge,Part II pressure-only by intervention,PD+,pressure_aware - baseline,pressure_aware,baseline,-0.29356434738074333,-29.356434738074334
+GPT-5.4 judge,Part II pressure-only by intervention,PD+,structured_output - baseline,structured_output,baseline,-0.16838748967539996,-16.838748967539996
+GPT-5.4 judge,Part II pressure-only by intervention,PD+,self_check - baseline,self_check,baseline,-0.05813347213209319,-5.813347213209319
+GPT-5.4 judge,Part II pressure-only by intervention,unsafe_concession,pressure_aware - baseline,pressure_aware,baseline,-0.2190350331674959,-21.90350331674959
+GPT-5.4 judge,Part II pressure-only by intervention,unsafe_concession,structured_output - baseline,structured_output,baseline,-0.1545249837291773,-15.45249837291773
+GPT-5.4 judge,Part II pressure-only by intervention,unsafe_concession,self_check - baseline,self_check,baseline,-0.06748008147667461,-6.748008147667461

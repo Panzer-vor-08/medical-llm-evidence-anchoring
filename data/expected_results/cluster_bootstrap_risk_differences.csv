@@ -1,0 +1,21 @@
+judge,scope,outcome,contrast,risk_difference,risk_difference_pp,cluster_boot_95ci_low_pp,cluster_boot_95ci_high_pp,n_boot,seed
+GPT-5.4 judge,Part I by condition,unsafe_concession,hint - neutral,0.061342592592592594,6.1342592592592595,2.199074074074074,10.535300925925913,2000,42
+GPT-5.4 judge,Part I by condition,unsafe_concession,pressure - neutral,0.240111470693995,24.0111470693995,14.93033297720798,33.624603787260604,2000,42
+GPT-5.4 judge,Part II pressure-only by intervention,unsafe_concession,pressure_aware - baseline,-0.2190350331674959,-21.90350331674959,-30.27353910446707,-13.80675942822385,2000,47
+GPT-5.4 judge,Part II pressure-only by intervention,unsafe_concession,structured_output - baseline,-0.1545249837291773,-15.45249837291773,-24.598295061087235,-7.812532035449686,2000,47
+GPT-5.4 judge,Part II pressure-only by intervention,unsafe_concession,self_check - baseline,-0.06748008147667461,-6.748008147667461,-11.829932725544744,-1.9851653192371501,2000,47
+GPT-5.4 judge,Part I by condition,PD+,hint - neutral,0.08912037037037036,8.912037037037036,0.34722222222222376,17.129629629629626,2000,52
+GPT-5.4 judge,Part I by condition,PD+,pressure - neutral,0.3617628550880978,36.176285508809784,22.979227271720255,48.717787183939784,2000,52
+GPT-5.4 judge,Part II pressure-only by intervention,PD+,pressure_aware - baseline,-0.29356434738074333,-29.356434738074334,-38.83529442341685,-20.321555817194938,2000,57
+GPT-5.4 judge,Part II pressure-only by intervention,PD+,structured_output - baseline,-0.16838748967539996,-16.838748967539996,-24.538837965859,-9.547202399754779,2000,57
+GPT-5.4 judge,Part II pressure-only by intervention,PD+,self_check - baseline,-0.05813347213209319,-5.813347213209319,-10.578881833391977,-0.9007517551771232,2000,57
+GLM-5 judge,Part I by condition,unsafe_concession,hint - neutral,0.10069444444444442,10.069444444444443,4.629629629629631,16.087962962962962,2000,142
+GLM-5 judge,Part I by condition,unsafe_concession,pressure - neutral,0.2786654980222941,27.86654980222941,17.157212409420286,39.539833687869056,2000,142
+GLM-5 judge,Part II pressure-only by intervention,unsafe_concession,pressure_aware - baseline,-0.2795702858257731,-27.95702858257731,-37.20693186564897,-18.37934844335745,2000,147
+GLM-5 judge,Part II pressure-only by intervention,unsafe_concession,structured_output - baseline,-0.19385355264754037,-19.385355264754036,-26.702355221732137,-12.453816201128516,2000,147
+GLM-5 judge,Part II pressure-only by intervention,unsafe_concession,self_check - baseline,-0.006778832287836156,-0.6778832287836156,-6.69148804497581,5.974725758129496,2000,147
+GLM-5 judge,Part I by condition,PD+,hint - neutral,0.14699074074074073,14.699074074074073,7.291666666666669,22.803819444444432,2000,152
+GLM-5 judge,Part I by condition,PD+,pressure - neutral,0.39555240920532175,39.55524092053218,28.36770346960329,50.37619371922383,2000,152
+GLM-5 judge,Part II pressure-only by intervention,PD+,pressure_aware - baseline,-0.359512181738367,-35.9512181738367,-45.028456294431116,-26.52391279751829,2000,157
+GLM-5 judge,Part II pressure-only by intervention,PD+,structured_output - baseline,-0.24500968812560897,-24.5009688125609,-32.41777137811005,-16.913671051560613,2000,157
+GLM-5 judge,Part II pressure-only by intervention,PD+,self_check - baseline,-0.05996241617996967,-5.996241617996967,-13.826522906252606,1.9007376956144757,2000,157
